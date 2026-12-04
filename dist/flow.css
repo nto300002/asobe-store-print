@@ -1,0 +1,16 @@
+.flow-main { background: var(--cream); }
+.flow-chart { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); background: #fff; }
+.flow-card { position: relative; min-height: 300px; padding: 30px 24px; border-left: 1px solid var(--line); }
+.flow-card:first-child { border-left: 0; }
+.flow-card:not(:last-child)::after { content: '→'; position: absolute; z-index: 1; right: -16px; top: 44px; width: 32px; height: 32px; border-radius: 50%; background: var(--orange); color: #fff; text-align: center; line-height: 32px; font-size: 1.05rem; font-weight: 800; }
+.flow-card strong { display: block; color: var(--orange); font-size: .76rem; letter-spacing: .08em; }
+.flow-card h2 { font-size: 1.15rem; margin: 6px 0 18px; line-height: 1.45; }
+.flow-card p { margin: 0; font-size: .9rem; line-height: 1.85; }
+.flow-top { height: 22px; color: var(--orange); font-size: .68rem; font-weight: 800; letter-spacing: .11em; }
+
+@media (max-width: 720px) {
+  .flow-chart { display: block; }
+  .flow-card { min-height: 0; padding: 24px 20px; border-left: 0; border-top: 1px solid var(--line); }
+  .flow-card:first-child { border-top: 0; }
+  .flow-card:not(:last-child)::after { content: '↓'; left: 50%; right: auto; top: auto; bottom: -16px; transform: translateX(-50%); }
+}
