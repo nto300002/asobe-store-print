@@ -1,4 +1,4 @@
-const CACHE_NAME = 'asobe-store-v5';
+const CACHE_NAME = 'asobe-store-v6';
 const ROUTES = ['/', '/pricing', '/flow', '/printing', '/data', '/faq', '/about'];
 
 self.addEventListener('install', (event) => {
